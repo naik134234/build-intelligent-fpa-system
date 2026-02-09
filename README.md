@@ -10,4 +10,4 @@ app_port: 7860
 
 # Intelligent FPA System
 
-This is a React + Vite application deployed on Hugging Face Spaces using Docker.
+This is a React + Vite application hosted on [GitHub](https://github.com/naik134234/build-intelligent-fpa-system) and deployed on Hugging Face Spaces using Docker.
